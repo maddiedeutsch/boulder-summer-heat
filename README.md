@@ -45,3 +45,11 @@ Summers in the 2020s have averaged about 20 days at or above 90°F, more than se
 1. Install Python 3.11 with `pandas`, `requests`, `matplotlib`, and `jupyter`.
 2. Clone this repo and run `jupyter notebook` in the folder.
 3. Open `analysis.ipynb` and choose **Kernel > Restart Kernel and Run All Cells**. It downloads the data (about 1 minute), cleans it, and recreates every table and figure.
+
+
+## Responsible data collection
+
+Before collecting data, we read Open-Meteo's terms of service, which allow free non-commercial use, and checked the site's robots.txt. We sent 46 requests (one per summer), 1 second apart, with an identifying User-Agent. The data has no personal information.
+
+## AI Use
+We used Claude (Anthropic) to check our repo against the project rubric. All results come from our own code and data, and we reviewed and edited everything we submitted.
