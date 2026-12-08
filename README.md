@@ -19,6 +19,8 @@ Are Boulder summers getting hotter? This project counts the number of days each 
 
 **Left out:** the 46 raw JSON responses (`data/raw/`) and the full cleaned CSV. The license allows sharing, but they are fully reproducible by running the notebook, and keeping only a sample keeps the repo small. The data contains no personal information.
 
+The full dataset (4,232 rows) isn't stored in this repo because you can regenerate it by running analysis.ipynb, so I included only a 20-row sample and the summer summary. This keeps the repo small and means anyone can rebuild the data directly from the Open-Meteo API.
+
 ## Methods
 
 1. **Collect** (`analysis.ipynb`, sections 1 and 2): 46 requests to the Open-Meteo API, one per summer, saved as raw JSON.
